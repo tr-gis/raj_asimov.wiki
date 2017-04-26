@@ -1,0 +1,3 @@
+To compare the outputs of the different solvers, do the following:  
+1.Go to moveit_tutorials/doc/pr2_tutorials/planning/src. Here you will find move_group_interface_tutorial.cpp that contains the code for setting goal state and visualizing trajectory.  
+2.Next modify package name at second line of the file moveit_tutorials/doc/pr2_tutorials/planning/launch/move_group_interface_tutorial.launch. For package corresponding to different solvers refer first page of this wiki.
